@@ -35,18 +35,5 @@ Javascript
 
 The game logic is entirely coded in Object-Oriented Javascript. 
 
-> 
 
-Implementation Timeline
 
-    Day 1: Creating the logic behind the character movement as well as using canvas to create the wireframe model, character model, as well as tying the WAD keys to correspond to the proper movement of the character.
-
-    Day 2: Creating the platforms and an algorithm to randomly generate the platforms that extend beyond the top part of the screen. As the player moves up, the screen will move and keep rendering the platforms that will appear as well as removing the clouds that are below the character now.
-
-    Day 3: Creating a score tracker of the game and and bug cleanups.
-
-Bonus Features
-
-Bonus MVP 1: Ability to utilize different character models as well as different themes of the map.
-
-One idea is that a character select-screen that allows you to pick between different characters as well as pick a theme for the map that changes the background, platform models, etc.
