@@ -9,7 +9,7 @@ App Academy JavaScript Project
 
 ## Setup 
 
-Just drag index.html to any browser of your choice and click 'enter' to start playing
+Click 'enter' to start playing
 
 # Functionality and MVPs
 
